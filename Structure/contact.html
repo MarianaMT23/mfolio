@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="./scss/style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="../Structure/aboutme.html">About Me</a>
+            <a href="../Structure/projects.html">Projects</a>
+            <a href="../Structure/contact.html">Contact Me</a>
+            <a href="../Structure/index.html"> Home</a>
+
+        </nav>
+    </header>
+
+            <div class="formbox">
+                <form id="contactfrm" method="GET" action="" onclick="btn">
+                    <div id="ErrorName"></div>
+                  
+                        <label for="fname">Name:</label>
+                        <input type="text" id="fname" name="fname" placeholder="Enter your name">
+                        <span  id="fname-error"></span>
+                      
+                  
+                   <div id="ErrorLastName"></div>
+                        <label for="lname">Last Name:</label>
+                        <input type="text" id="lname" name="lname" placeholder="Enter your last name">
+                        <span id="lname-error"></span>
+
+                    <div id="ErrorEmail"></div>
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" placeholder="youreemail@gmail.com">
+                         <span id="email-error"></span>
+                    
+                    <div id="ErrorMessage"></div>
+                        <label for="message">Message:</label>
+                        <textarea  id="message" cols="50" rows="10"></textarea>
+                      
+                    
+            
+                         <input type="submit" value="submit" id="btn">
+                         <div id="sucess"></div>
+                  <!-- Still have to add success message-->
+                </form>
+            </div>
+
+        <script src="./JavaS/source.js"></script>
+    <footer>
+         © M-folio 2025 - All Rights Reserved
+
+        <a href="./aboutme.html">About Me</a>
+        <a href="./projects.html">Projects</a>
+        <a href="./contact.html">Contact Me</a>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,72 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #E5DCC5; /*background colour to keep consistency in design*/
+  font-family: "Gabriela";
+}
+
+/*header*/
+header h2 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Seeting & Styling navigation menu*/
+nav {
+  display: flex;
+  justify-content: center;
+  padding: 3vh;
+}
+
+nav a {
+  text-decoration: none;
+  padding: 1%;
+  margin: 1%;
+  color: #848FA5;
+  background: #2D2D2A;
+}
+
+nav a:hover {
+  background-color: #C14953;
+  color: #E5DCC5;
+}
+
+/*Hero section*/
+.hero {
+  background-image: url(../IMG/IMG_5502.JPG);
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: center;
+  top: 18%;
+  position: absolute;
+  height: 45vh;
+  width: 100vw;
+}
+
+/**/
+main {
+  display: flex;
+}
+
+/*Currently has given a height of dvh & dvw on the footer has it works better for 
+any devixe that im looking at*/
+footer {
+  height: 15dvh;
+  width: 100dvw;
+  display: block;
+  background-color: #2D2D2A;
+  position: fixed;
+  bottom: 0;
+}
+
+footer strong {
+  color: #848FA5;
+  display: inline;
+  justify-content: space-evenly;
+  float: right;
+}/*# sourceMappingURL=ratstyle.css.map */

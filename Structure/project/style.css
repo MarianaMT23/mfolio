@@ -1,0 +1,37 @@
+*{
+    padding:0;
+    margin: 0;
+    box-sizing: content-box;
+}
+img{
+    position: relative;
+    margin-left: 40%;
+    height: 15%;
+    width: 20%;
+    top:15%;
+}
+head,body{
+    background-color: cadetblue;
+}
+h1{
+    color: rgb(255, 255, 255);
+    font-size: larger;
+    text-align: center;
+}
+h3{
+    color: white;
+    text-align: center;
+}
+.FindOutBox{
+    height: 20vh;
+    width: 30vw;
+    position: relative;
+    align-items: center;}
+button{
+    display: block;
+    margin:0 auto;
+    align-items: center;
+    height: 10vh;
+    width: 15vw;
+    background-color:rgba(0, 128, 128, 0.628);    
+}

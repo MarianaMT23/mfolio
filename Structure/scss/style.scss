@@ -1,0 +1,186 @@
+*{
+    padding:0 auto;
+    margin:0 auto;
+    box-sizing:border-box;
+}
+
+body{
+    background-color:#06402b;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+/*Header with a navigation menu on the side*/
+header{
+    width: 10vw;
+    height:100vh;
+    background-color: #808080da;
+    position: fixed;
+    top:0%;
+}
+/*Code for the navigation*/
+nav a{
+    text-decoration: none;
+    justify-content:space-evenly;
+    text-align: left;
+    display: block;
+    line-height:6;
+    color: whitesmoke;
+    cursor:grab;
+}
+nav a:hover{
+    color:goldenrod;
+    background: #3c4142ce;
+}
+
+/*Code for logo*/
+.logo img{
+margin-left: 35%;
+margin-top: 10%;
+border-radius: 50%;
+position: fixed;
+filter: blur(25%);
+}
+.logo :hover > img{
+    overlay: initial;
+    opacity: 25%;
+    transform: 0.8s;
+}
+
+/* code for the clock function design*/
+#clock{
+    padding: 15px 20px;
+    margin:10px 10px;
+    display:flex;
+    float: right;
+    color: rgb(255, 255, 255);
+    border: 2px solid goldenrod;
+    
+}
+
+#clock:hover{
+    background: #3C4142;
+}
+
+
+footer
+{
+    width: 100vw;
+    height: 15vh;
+    bottom:0;
+    left: 0;
+    position: fixed;
+    background-color: #3C4142;
+    color: aliceblue;
+}
+
+footer a{
+    text-decoration: none;
+    align-content: center;
+    color: aliceblue;
+    position:relative;
+    display: inline;
+    top: 25%;
+    margin:5%;
+    
+}
+
+/*code for  About Me webpage*/
+img .about{
+    display: inline;
+
+}
+.para-border{
+    width: 40vw;
+    height: 45vh;
+    border: 1px solid greenyellow;
+}
+p{
+    color: aliceblue;
+    display: inline-block;
+    position: absolute;
+    left: 35vw;
+    bottom:40vh;
+}
+/*code for form on contact.html*/
+.formbox{
+    display: inline-block;
+    position: absolute;
+    padding: 10%;
+    margin-left: 25%;
+    justify-content: center;
+    height: 65vh;
+    width: 50vw;
+    top: 5%;
+    background-color: #daa520;
+}
+.formbox #contactfrm .label, .input{
+    display: inline;
+    height: 5vh;
+    width: 10%;
+}
+.formbox #btn{
+    height: 10vh;
+    width: 10vw;
+    display: block;
+}
+
+
+
+/*Code for projects.html under*/
+.flip-container{
+    height: 60vh;
+    width: 45vw;
+    display: flex;
+    gap:10%;
+
+}
+
+.flipcard {
+top: 25%;
+height: 100%;
+width: 100%;
+position: relative;
+transition: transform 1200ms;
+transform-style: preserve-3d;
+}
+
+
+
+.flip-container:hover > .flipcard{
+    cursor: pointer;
+    transform: rotateY(180deg);
+}
+.front , .front2 ,.back{
+    height: 100%;
+    width: 100%;
+    border-radius: 1rem;
+    position: absolute;
+    box-shadow: 2px 5px 2px 5px #808080da;
+    backface-visibility: hidden;
+}
+
+.front{
+background-image: url(../images/ChatGPT\ Image\ Sep\ 20\,\ 2025\,\ 10_57_06\ PM.png);
+background-position: center;
+background-size:contain;
+background-repeat: no-repeat;
+z-index: 9999;
+}
+.front2{
+    background-image: url(../images/view-cute-rat-blanket.jpg);
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+    z-index: 9999;
+}
+/*Giving the back of the flipcard a color and styling the text inside*/
+.back{
+    background-color:#daa520;
+    transform: rotateY(180deg);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: aliceblue;
+    gap:5%;
+}
+
